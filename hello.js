@@ -8,3 +8,6 @@ for (let i = 1; i < 11; i++) {
 
 const fullName = 'Penchoooo';
 console.log(fullName);
+
+const myAge = 25;
+const ageInFiveYears = myAge + 5;
