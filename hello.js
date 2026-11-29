@@ -8,3 +8,4 @@ for (let i = 1; i < 11; i++) {
 
 
 const myAge = 30;
+let yourName = 'AABBCC';
