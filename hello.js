@@ -11,9 +11,7 @@ console.log(fullName);
 
 const myAge = 25;
 const ageInFiveYears = myAge + 5;
-
 let school = "something";
-
 
 
 for (const num = 1; num < 11; num++) {
